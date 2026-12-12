@@ -173,8 +173,6 @@ import Column from "primevue/column";
 import VueEasyLightbox from "vue-easy-lightbox";
 import { PencilIcon, TrashIcon, EyeIcon } from "@heroicons/vue/24/solid";
 import Modal from "@/Components/Modal.vue";
-
-import jsPDF from "jspdf";
 import SecondaryLink from "@/Components/SecondaryLink.vue";
 const swal = inject("$swal");
 
